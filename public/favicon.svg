@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Notkollen">
+  <rect x="0" y="0" width="512" height="512" rx="96" fill="#B45309"/>
+  <line x1="300" y1="150" x2="300" y2="330" stroke="#FBF7EF" stroke-width="26" stroke-linecap="round"/>
+  <path d="M300 150 q70 30 46 104 q-14 -52 -46 -62 z" fill="#FBF7EF"/>
+  <ellipse cx="256" cy="344" rx="72" ry="52" transform="rotate(-18 256 344)" fill="#FBF7EF"/>
+</svg>

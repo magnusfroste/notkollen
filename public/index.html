@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Notkollen – notläsning, musik åk 4–6</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Notkollen i musik åk 4–6: läs noter. Hur många slag får noten, vilken ton står det på G-klavens notsystem och hur många slag fattas i takten. Frågan skrivs och läses upp.">
+<meta name="theme-color" content="#FBF7EF">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="startskarm">
+  <div class="startinre">
+    <div id="startkotte" aria-hidden="true"></div>
+    <h1>Notkollen</h1>
+    <p class="starttext">Läs noter. En not ritas och du trycker på det som stämmer. Nivå 1: hur många slag får noten? Nivå 2: vilken ton står det på notsystemet? Nivå 3: hur många slag fattas för att takten ska bli full? Rätt svar ger en stjärna, och fel kostar inget: du försöker igen.</p>
+    <button id="spela" class="play" type="button">Spela</button>
+    <p class="starttext liten">Åk 4–6, musik. En runda tar ungefär fem minuter.</p>
+    <div class="larare">
+      <h2>För dig som är vuxen</h2>
+      <p><strong>Lgr22, musik åk 4–6:</strong> ”Musiksymboler, grafisk notation, ackordbeteckningar och grundläggande notkännedom.” (MU.4-6.2.5)</p>
+      <p>Appen tränar notläsning i tre nivåer. Nivå 1: notvärden – fjärdedelsnot (ett slag), halvnot (två slag), helnot (fyra slag), åttondelsnot (ett halvt slag) och prickad halvnot (tre slag). Nivå 2: tonnamn på G-klavens notsystem – eleven läser av var noten ligger på linjerna och i mellanrummen och får höra tonen (E, G, A, H, C). Nivå 3: att fylla en 4/4-takt – hur många slag fattas när en eller flera noter redan står i takten.</p>
+      <p>Varje not ritas i kod och frågan skrivs och läses upp, så appen fungerar med ljudet avstängt. Ett fel kostar ingen stjärna; efter ett fel kommer en uppmaning att titta igen, efter två pulserar rätt kort. Kunskapskrav: Skolverket, Lgr22. Notnamnen följer svensk tradition (C D E F G A H). Inga konton, ingen reklam, inga länkar ut, inga uppgifter om barn.</p>
+    </div>
+  </div>
+</div>
+
+<header id="hud" hidden>
+  <button id="nivaKnapp" type="button" aria-label="Byt nivå">Nivå 1</button>
+  <span class="stjarna" aria-hidden="true">★</span><span id="stjarnText" aria-label="stjärnor i denna nivå">0</span>
+  <span id="prickar" aria-hidden="true"></span>
+  <button id="ljud" type="button" aria-label="Stäng av ljudet" aria-pressed="true">🔊</button>
+</header>
+
+<main id="spel" hidden>
+  <div id="scen" aria-hidden="false"></div>
+  <p id="fragText">Titta på noten och välj det som stämmer.</p>
+  <div id="kort"></div>
+  <p id="svarText" aria-live="polite"></p>
+  <div id="nastarad"><button id="nasta" type="button" hidden>Nästa</button></div>
+</main>
+
+<div id="ruta" hidden>
+  <div class="ruteinre">
+    <div id="rutaKotte" aria-hidden="true"></div>
+    <p id="rutaText"></p>
+    <p id="rutaSiffra"></p>
+    <button id="rutaKnapp" type="button">Nivå 2</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+[
+ {
+  "text": "Notkollen. Notläsning. Titta på noten och tryck på det som stämmer.",
+  "röst": "sv"
+ },
+ {
+  "text": "Nivå ett. Notvärden. Titta på noten och välj hur många slag den får.",
+  "röst": "sv"
+ },
+ {
+  "text": "Nivå två. Tonnamn. Noten står på ett notsystem med G-klav. Vilken ton är det?",
+  "röst": "sv"
+ },
+ {
+  "text": "Nivå tre. Fyll takten. Hur många slag fattas för att takten ska bli full?",
+  "röst": "sv"
+ },
+ {
+  "text": "Hur många slag får den här noten?",
+  "röst": "sv"
+ },
+ {
+  "text": "Fjärdedelsnoten är en fylld not med stjälk. Den får ett slag och är grunden i takten.",
+  "röst": "sv"
+ },
+ {
+  "text": "Halvnoten har ett tomt huvud med stjälk. Den får två slag, alltså dubbelt så lång som fjärdedelsnoten.",
+  "röst": "sv"
+ },
+ {
+  "text": "Helnoten har ett tomt huvud utan stjälk. Den får fyra slag och fyller en hel 4/4-takt.",
+  "röst": "sv"
+ },
+ {
+  "text": "Åttondelsnoten är en fylld not med stjälk och en flik. Den får ett halvt slag – två åttondelar blir ett slag.",
+  "röst": "sv"
+ },
+ {
+  "text": "Hur många slag får noten med pricken?",
+  "röst": "sv"
+ },
+ {
+  "text": "Pricken förlänger noten med hälften. En halvnot (två slag) med prick blir tre slag.",
+  "röst": "sv"
+ },
+ {
+  "text": "Vilken ton står det här?",
+  "röst": "sv"
+ },
+ {
+  "text": "Noten ligger på den nedersta linjen i G-klaven. Där ligger tonen E.",
+  "röst": "sv"
+ },
+ {
+  "text": "Noten ligger på den näst nedersta linjen. Det är G-linjen, tonen G.",
+  "röst": "sv"
+ },
+ {
+  "text": "Noten ligger i mellanrummet mellan G- och H-linjerna. Där ligger tonen A.",
+  "röst": "sv"
+ },
+ {
+  "text": "Noten ligger på den mittersta linjen. Där ligger tonen H.",
+  "röst": "sv"
+ },
+ {
+  "text": "Noten ligger i mellanrummet ovanför H-linjen. Där ligger tonen C.",
+  "röst": "sv"
+ },
+ {
+  "text": "En fjärdedelsnot står i takten. Hur många slag fattas för att fylla 4/4?",
+  "röst": "sv"
+ },
+ {
+  "text": "En 4/4-takt rymmer fyra slag. En fjärdedelsnot tar ett slag, så tre slag fattas.",
+  "röst": "sv"
+ },
+ {
+  "text": "En halvnot står i takten. Hur många slag fattas för att fylla 4/4?",
+  "röst": "sv"
+ },
+ {
+  "text": "Halvnoten tar två slag. Kvar till fyra slag fattas två slag.",
+  "röst": "sv"
+ },
+ {
+  "text": "Två fjärdedelsnoter står i takten. Hur många slag fattas?",
+  "röst": "sv"
+ },
+ {
+  "text": "Två fjärdedelsnoter tar två slag. Då fattas två slag till fyra.",
+  "röst": "sv"
+ },
+ {
+  "text": "En halvnot och en fjärdedelsnot står i takten. Hur många slag fattas?",
+  "röst": "sv"
+ },
+ {
+  "text": "Halvnoten (två slag) och fjärdedelsnoten (ett slag) blir tre slag tillsammans. Ett slag fattas.",
+  "röst": "sv"
+ },
+ {
+  "text": "En helnot står i takten. Hur många slag fattas för att fylla 4/4?",
+  "röst": "sv"
+ },
+ {
+  "text": "Helnoten tar fyra slag och fyller hela 4/4-takten. Inget slag fattas.",
+  "röst": "sv"
+ },
+ {
+  "text": "Inte riktigt. Titta på noten en gång till och försök igen.",
+  "röst": "sv"
+ },
+ {
+  "text": "Titta på kortet som pulserar. Där står svaret.",
+  "röst": "sv"
+ },
+ {
+  "text": "Nivån är klar. Bra jobbat!",
+  "röst": "sv"
+ },
+ {
+  "text": "Alla nivåer är klara. Vilken notläsare du är!",
+  "röst": "sv"
+ }
+]
