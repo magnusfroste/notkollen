@@ -16,9 +16,12 @@
       s += '<line x1="200" y1="' + LINE_Y[i] + '" x2="800" y2="' + LINE_Y[i] +
         '" stroke="' + LINJE + '" stroke-width="3"/>';
     }
-    /* G-klav: ett stiliserat G där G-linjen ligger (2:a linjen underifrån) */
-    s += '<text x="248" y="322" text-anchor="middle" font-family="Georgia,\'Times New Roman\',serif" ' +
-      'font-size="190" font-style="italic" font-weight="700" fill="' + INK + '">G</text>';
+    /* G-klav: ritad som en klav – spiralen slingrar sig runt G-linjen (2:a linjen underifrån) */
+    s += '<path d="M252 314 Q228 316 230 294 Q234 270 262 272 Q292 276 290 306 Q286 342 248 344 ' +
+      'Q200 344 200 300 Q202 260 236 228 Q270 196 270 158 Q270 122 256 120 Q240 122 240 160 L256 400 ' +
+      'Q258 424 238 424 Q222 422 224 406" fill="none" stroke="' + INK + '" stroke-width="9" ' +
+      'stroke-linecap="round" stroke-linejoin="round"/>';
+    s += '<circle cx="232" cy="404" r="11" fill="' + INK + '"/>';
     return s;
   }
 
