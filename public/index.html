@@ -2,6 +2,8 @@
 <html lang="sv">
 <head>
 <meta charset="utf-8">
+<meta name="skolappar:version" content="2">
+<meta name="skolappar:updated" content="2026-12-02">
 <title>Notkollen – notläsning, musik åk 4–6</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Notkollen i musik åk 4–6: läs noter. Hur många slag får noten, vilken ton står det på G-klavens notsystem och hur många slag fattas i takten. Frågan skrivs och läses upp.">
@@ -14,7 +16,6 @@
 <body>
 <div id="startskarm">
   <div class="startinre">
-    <div id="startkotte" aria-hidden="true"></div>
     <h1>Notkollen</h1>
     <p class="starttext">Läs noter. En not ritas och du trycker på det som stämmer. Nivå 1: hur många slag får noten? Nivå 2: vilken ton står det på notsystemet? Nivå 3: hur många slag fattas för att takten ska bli full? Rätt svar ger en stjärna, och fel kostar inget: du försöker igen.</p>
     <button id="spela" class="play" type="button">Spela</button>
@@ -25,6 +26,7 @@
       <p>Appen tränar notläsning i tre nivåer. Nivå 1: notvärden – fjärdedelsnot (ett slag), halvnot (två slag), helnot (fyra slag), åttondelsnot (ett halvt slag) och prickad halvnot (tre slag). Nivå 2: tonnamn på G-klavens notsystem – eleven läser av var noten ligger på linjerna och i mellanrummen och får höra tonen (E, G, A, H, C). Nivå 3: att fylla en 4/4-takt – hur många slag fattas när en eller flera noter redan står i takten.</p>
       <p>Varje not ritas i kod och frågan skrivs och läses upp, så appen fungerar med ljudet avstängt. Ett fel kostar ingen stjärna; efter ett fel kommer en uppmaning att titta igen, efter två pulserar rätt kort. Kunskapskrav: Skolverket, Lgr22. Notnamnen följer svensk tradition (C D E F G A H). Inga konton, ingen reklam, inga länkar ut, inga uppgifter om barn.</p>
     </div>
+    <p class="version">Version 2 · uppdaterad 2026-12-02</p>
   </div>
 </div>
 
@@ -45,7 +47,7 @@
 
 <div id="ruta" hidden>
   <div class="ruteinre">
-    <div id="rutaKotte" aria-hidden="true"></div>
+    <div id="rutaKotte" aria-hidden="true"><img src="kotten/jublar.svg" alt="" width="72" height="72"></div>
     <p id="rutaText"></p>
     <p id="rutaSiffra"></p>
     <button id="rutaKnapp" type="button">Nivå 2</button>
